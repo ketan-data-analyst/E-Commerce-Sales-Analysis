@@ -1,0 +1,501 @@
+Order_ID,Order_Date,Customer_Name,Product,Category,Region,Quantity,Unit_Price,Unit_Cost
+ORD0001,2025-10-10,Kavya,Laptop,Electronics,South,3,55000,43000
+ORD0002,2025-02-01,Kavya,Desk Lamp,Furniture,North,1,1200,650
+ORD0003,2025-12-23,Aditya,Jeans,Fashion,West,4,1800,950
+ORD0004,2025-07-07,Rohan,Table,Furniture,West,3,8500,5400
+ORD0005,2025-05-16,Neha,Jeans,Fashion,West,4,1800,950
+ORD0006,2025-05-27,Raj,Chair,Furniture,East,3,4500,2800
+ORD0007,2025-03-24,Priya,Shoes,Fashion,East,5,2500,1400
+ORD0008,2025-11-10,Raj,Laptop,Electronics,South,4,55000,43000
+ORD0009,2025-10-04,Aditya,Mobile,Electronics,South,1,18000,13500
+ORD0010,2025-06-12,Simran,Backpack,Accessories,East,4,1500,800
+ORD0011,2025-03-13,Pooja,Table,Furniture,South,3,8500,5400
+ORD0012,2025-07-19,Neha,Laptop,Electronics,East,4,55000,43000
+ORD0013,2025-09-29,Pooja,Backpack,Accessories,West,3,1500,800
+ORD0014,2025-11-27,Pooja,Shirt,Fashion,North,3,1200,650
+ORD0015,2025-03-11,Sneha,Table,Furniture,North,4,8500,5400
+ORD0016,2025-05-01,Vikram,Shoes,Fashion,East,4,2500,1400
+ORD0017,2025-06-09,Neha,Backpack,Accessories,West,4,1500,800
+ORD0018,2025-02-05,Rahul,Table,Furniture,West,5,8500,5400
+ORD0019,2025-10-21,Raj,Shoes,Fashion,South,5,2500,1400
+ORD0020,2025-03-29,Kavya,Headphones,Electronics,East,1,2500,1500
+ORD0021,2025-03-14,Raj,Desk Lamp,Furniture,North,4,1200,650
+ORD0022,2025-10-12,Kavya,Table,Furniture,South,4,8500,5400
+ORD0023,2025-10-12,Meera,Headphones,Electronics,South,3,2500,1500
+ORD0024,2025-01-14,Rohan,Jeans,Fashion,North,1,1800,950
+ORD0025,2025-09-01,Kavya,Shoes,Fashion,South,5,2500,1400
+ORD0026,2025-01-29,Nisha,Jeans,Fashion,East,4,1800,950
+ORD0027,2025-07-22,Priya,Jeans,Fashion,East,4,1800,950
+ORD0028,2025-08-09,Aarav,Shirt,Fashion,South,3,1200,650
+ORD0029,2025-03-20,Anjali,Backpack,Accessories,South,5,1500,800
+ORD0030,2025-01-13,Vikram,Desk Lamp,Furniture,West,1,1200,650
+ORD0031,2025-04-13,Mohit,Desk Lamp,Furniture,South,3,1200,650
+ORD0032,2025-02-16,Meera,Chair,Furniture,East,4,4500,2800
+ORD0033,2025-08-31,Amit,Backpack,Accessories,South,3,1500,800
+ORD0034,2025-04-28,Neha,Desk Lamp,Furniture,South,1,1200,650
+ORD0035,2025-02-02,Nisha,Mobile,Electronics,East,4,18000,13500
+ORD0036,2025-09-19,Neha,Shoes,Fashion,West,3,2500,1400
+ORD0037,2025-02-25,Sneha,Backpack,Accessories,East,3,1500,800
+ORD0038,2025-03-02,Pooja,Shoes,Fashion,North,2,2500,1400
+ORD0039,2025-08-19,Arjun,Chair,Furniture,South,5,4500,2800
+ORD0040,2025-05-06,Rohan,Laptop,Electronics,South,5,55000,43000
+ORD0041,2025-11-28,Sneha,Shirt,Fashion,East,3,1200,650
+ORD0042,2025-10-06,Riya,Headphones,Electronics,South,4,2500,1500
+ORD0043,2025-09-19,Nisha,Headphones,Electronics,South,4,2500,1500
+ORD0044,2025-01-29,Priya,Headphones,Electronics,South,5,2500,1500
+ORD0045,2025-06-16,Aditya,Mobile,Electronics,North,4,18000,13500
+ORD0046,2025-10-23,Meera,Shirt,Fashion,East,1,1200,650
+ORD0047,2025-11-09,Aarav,Shoes,Fashion,West,3,2500,1400
+ORD0048,2025-08-31,Amit,Table,Furniture,South,4,8500,5400
+ORD0049,2025-08-02,Priya,Mobile,Electronics,East,4,18000,13500
+ORD0050,2025-10-04,Amit,Laptop,Electronics,West,1,55000,43000
+ORD0051,2025-06-30,Neha,Mobile,Electronics,South,4,18000,13500
+ORD0052,2025-09-05,Rohan,Mobile,Electronics,North,3,18000,13500
+ORD0053,2025-03-04,Anjali,Table,Furniture,West,5,8500,5400
+ORD0054,2025-06-13,Rahul,Jeans,Fashion,East,3,1800,950
+ORD0055,2025-01-09,Neha,Headphones,Electronics,West,3,2500,1500
+ORD0056,2025-06-20,Nisha,Shoes,Fashion,North,1,2500,1400
+ORD0057,2025-06-27,Kavya,Headphones,Electronics,South,3,2500,1500
+ORD0058,2025-02-28,Meera,Backpack,Accessories,East,3,1500,800
+ORD0059,2025-04-08,Riya,Desk Lamp,Furniture,South,3,1200,650
+ORD0060,2025-11-07,Amit,Jeans,Fashion,South,1,1800,950
+ORD0061,2025-10-29,Aarav,Shirt,Fashion,West,3,1200,650
+ORD0062,2025-04-21,Meera,Mobile,Electronics,South,1,18000,13500
+ORD0063,2025-09-03,Rohan,Chair,Furniture,South,2,4500,2800
+ORD0064,2025-09-24,Aditya,Chair,Furniture,West,4,4500,2800
+ORD0065,2025-02-09,Arjun,Shirt,Fashion,West,5,1200,650
+ORD0066,2025-03-28,Aarav,Headphones,Electronics,North,3,2500,1500
+ORD0067,2025-05-16,Rahul,Jeans,Fashion,West,3,1800,950
+ORD0068,2025-12-18,Rahul,Desk Lamp,Furniture,North,5,1200,650
+ORD0069,2025-04-17,Arjun,Chair,Furniture,East,5,4500,2800
+ORD0070,2025-12-28,Mohit,Headphones,Electronics,North,1,2500,1500
+ORD0071,2025-01-17,Anjali,Jeans,Fashion,South,5,1800,950
+ORD0072,2025-02-25,Simran,Backpack,Accessories,North,4,1500,800
+ORD0073,2025-11-22,Vikram,Desk Lamp,Furniture,West,1,1200,650
+ORD0074,2025-06-21,Rahul,Jeans,Fashion,North,4,1800,950
+ORD0075,2025-08-30,Amit,Shirt,Fashion,South,5,1200,650
+ORD0076,2025-09-26,Aditya,Laptop,Electronics,South,2,55000,43000
+ORD0077,2025-12-08,Mohit,Laptop,Electronics,North,1,55000,43000
+ORD0078,2025-01-25,Raj,Mobile,Electronics,West,1,18000,13500
+ORD0079,2025-03-07,Pooja,Table,Furniture,East,4,8500,5400
+ORD0080,2025-01-17,Neha,Desk Lamp,Furniture,South,2,1200,650
+ORD0081,2025-10-11,Rahul,Backpack,Accessories,West,3,1500,800
+ORD0082,2025-06-08,Rohan,Jeans,Fashion,West,1,1800,950
+ORD0083,2025-03-25,Anjali,Mobile,Electronics,North,1,18000,13500
+ORD0084,2025-12-20,Rohan,Chair,Furniture,South,3,4500,2800
+ORD0085,2025-09-11,Nisha,Backpack,Accessories,East,3,1500,800
+ORD0086,2025-11-12,Raj,Mobile,Electronics,North,4,18000,13500
+ORD0087,2025-09-27,Raj,Laptop,Electronics,North,3,55000,43000
+ORD0088,2025-07-27,Mohit,Mobile,Electronics,North,2,18000,13500
+ORD0089,2025-04-20,Rohan,Backpack,Accessories,South,3,1500,800
+ORD0090,2025-04-25,Riya,Chair,Furniture,East,2,4500,2800
+ORD0091,2025-12-04,Sneha,Backpack,Accessories,North,3,1500,800
+ORD0092,2025-02-24,Arjun,Jeans,Fashion,West,1,1800,950
+ORD0093,2025-02-21,Aditya,Table,Furniture,South,1,8500,5400
+ORD0094,2025-03-02,Meera,Backpack,Accessories,North,5,1500,800
+ORD0095,2025-10-21,Amit,Table,Furniture,South,4,8500,5400
+ORD0096,2025-11-06,Aarav,Table,Furniture,East,1,8500,5400
+ORD0097,2025-10-30,Anjali,Headphones,Electronics,West,3,2500,1500
+ORD0098,2025-05-02,Karan,Headphones,Electronics,West,4,2500,1500
+ORD0099,2025-11-13,Nisha,Backpack,Accessories,East,2,1500,800
+ORD0100,2025-02-13,Pooja,Shoes,Fashion,West,3,2500,1400
+ORD0101,2025-08-26,Riya,Mobile,Electronics,West,2,18000,13500
+ORD0102,2025-07-13,Vikram,Shoes,Fashion,South,2,2500,1400
+ORD0103,2025-09-30,Raj,Backpack,Accessories,West,5,1500,800
+ORD0104,2025-11-18,Priya,Mobile,Electronics,South,3,18000,13500
+ORD0105,2025-02-23,Neha,Shirt,Fashion,West,2,1200,650
+ORD0106,2025-12-04,Rohan,Shirt,Fashion,West,5,1200,650
+ORD0107,2025-03-02,Neha,Jeans,Fashion,South,3,1800,950
+ORD0108,2025-06-16,Rohan,Mobile,Electronics,East,1,18000,13500
+ORD0109,2025-01-21,Neha,Table,Furniture,North,5,8500,5400
+ORD0110,2025-06-06,Meera,Laptop,Electronics,East,4,55000,43000
+ORD0111,2025-05-24,Raj,Desk Lamp,Furniture,South,5,1200,650
+ORD0112,2025-09-26,Simran,Jeans,Fashion,West,5,1800,950
+ORD0113,2025-01-16,Sneha,Jeans,Fashion,North,5,1800,950
+ORD0114,2025-03-25,Vikram,Headphones,Electronics,East,3,2500,1500
+ORD0115,2025-06-01,Anjali,Backpack,Accessories,North,1,1500,800
+ORD0116,2025-12-04,Karan,Shirt,Fashion,West,1,1200,650
+ORD0117,2025-11-01,Rohan,Laptop,Electronics,North,3,55000,43000
+ORD0118,2025-09-09,Priya,Backpack,Accessories,West,5,1500,800
+ORD0119,2025-11-26,Vikram,Desk Lamp,Furniture,West,2,1200,650
+ORD0120,2025-07-31,Nisha,Desk Lamp,Furniture,East,4,1200,650
+ORD0121,2025-10-12,Aditya,Chair,Furniture,North,5,4500,2800
+ORD0122,2025-04-28,Karan,Jeans,Fashion,West,5,1800,950
+ORD0123,2025-06-18,Nisha,Desk Lamp,Furniture,South,4,1200,650
+ORD0124,2025-04-02,Anjali,Chair,Furniture,North,1,4500,2800
+ORD0125,2025-06-24,Neha,Shoes,Fashion,South,4,2500,1400
+ORD0126,2025-05-04,Pooja,Headphones,Electronics,East,2,2500,1500
+ORD0127,2025-04-30,Amit,Table,Furniture,South,1,8500,5400
+ORD0128,2025-03-27,Anjali,Chair,Furniture,West,5,4500,2800
+ORD0129,2025-12-01,Simran,Chair,Furniture,South,4,4500,2800
+ORD0130,2025-06-18,Karan,Shirt,Fashion,West,5,1200,650
+ORD0131,2025-08-27,Vikram,Shoes,Fashion,West,3,2500,1400
+ORD0132,2025-10-07,Arjun,Jeans,Fashion,North,2,1800,950
+ORD0133,2025-09-26,Aarav,Mobile,Electronics,North,3,18000,13500
+ORD0134,2025-07-03,Simran,Chair,Furniture,West,1,4500,2800
+ORD0135,2025-08-13,Arjun,Backpack,Accessories,North,4,1500,800
+ORD0136,2025-07-31,Priya,Table,Furniture,East,5,8500,5400
+ORD0137,2025-02-20,Riya,Table,Furniture,West,1,8500,5400
+ORD0138,2025-05-29,Meera,Desk Lamp,Furniture,South,4,1200,650
+ORD0139,2025-10-18,Mohit,Backpack,Accessories,West,1,1500,800
+ORD0140,2025-09-21,Meera,Headphones,Electronics,North,1,2500,1500
+ORD0141,2025-08-13,Neha,Jeans,Fashion,North,1,1800,950
+ORD0142,2025-01-03,Meera,Jeans,Fashion,South,3,1800,950
+ORD0143,2025-07-10,Aditya,Chair,Furniture,West,5,4500,2800
+ORD0144,2025-07-08,Sneha,Table,Furniture,North,3,8500,5400
+ORD0145,2025-12-06,Raj,Mobile,Electronics,North,4,18000,13500
+ORD0146,2025-09-21,Priya,Mobile,Electronics,South,4,18000,13500
+ORD0147,2025-06-02,Mohit,Table,Furniture,West,2,8500,5400
+ORD0148,2025-09-24,Rahul,Chair,Furniture,East,5,4500,2800
+ORD0149,2025-10-06,Arjun,Desk Lamp,Furniture,South,4,1200,650
+ORD0150,2025-07-14,Rahul,Shirt,Fashion,South,1,1200,650
+ORD0151,2025-02-23,Priya,Backpack,Accessories,West,3,1500,800
+ORD0152,2025-09-27,Pooja,Shoes,Fashion,North,4,2500,1400
+ORD0153,2025-07-21,Mohit,Mobile,Electronics,West,2,18000,13500
+ORD0154,2025-08-12,Sneha,Table,Furniture,North,2,8500,5400
+ORD0155,2025-12-27,Aarav,Chair,Furniture,East,5,4500,2800
+ORD0156,2025-06-04,Rohan,Backpack,Accessories,South,5,1500,800
+ORD0157,2025-08-21,Rohan,Desk Lamp,Furniture,North,3,1200,650
+ORD0158,2025-01-12,Kavya,Jeans,Fashion,East,1,1800,950
+ORD0159,2025-06-15,Aditya,Laptop,Electronics,West,3,55000,43000
+ORD0160,2025-12-20,Sneha,Headphones,Electronics,South,3,2500,1500
+ORD0161,2025-04-21,Karan,Laptop,Electronics,West,4,55000,43000
+ORD0162,2025-07-18,Rohan,Table,Furniture,South,5,8500,5400
+ORD0163,2025-11-17,Kavya,Laptop,Electronics,South,4,55000,43000
+ORD0164,2025-01-16,Rohan,Desk Lamp,Furniture,East,5,1200,650
+ORD0165,2025-08-31,Rohan,Laptop,Electronics,East,4,55000,43000
+ORD0166,2025-09-06,Simran,Laptop,Electronics,West,1,55000,43000
+ORD0167,2025-03-29,Sneha,Headphones,Electronics,North,5,2500,1500
+ORD0168,2025-10-23,Neha,Table,Furniture,North,5,8500,5400
+ORD0169,2025-08-28,Mohit,Headphones,Electronics,North,1,2500,1500
+ORD0170,2025-02-27,Priya,Laptop,Electronics,West,4,55000,43000
+ORD0171,2025-10-20,Riya,Backpack,Accessories,North,2,1500,800
+ORD0172,2025-03-31,Priya,Desk Lamp,Furniture,East,5,1200,650
+ORD0173,2025-12-05,Rohan,Backpack,Accessories,West,5,1500,800
+ORD0174,2025-10-27,Raj,Chair,Furniture,South,1,4500,2800
+ORD0175,2025-03-15,Rohan,Shoes,Fashion,North,4,2500,1400
+ORD0176,2025-07-17,Aditya,Jeans,Fashion,East,4,1800,950
+ORD0177,2025-11-07,Amit,Laptop,Electronics,North,5,55000,43000
+ORD0178,2025-01-20,Neha,Table,Furniture,North,2,8500,5400
+ORD0179,2025-09-17,Karan,Laptop,Electronics,West,4,55000,43000
+ORD0180,2025-07-05,Priya,Chair,Furniture,North,4,4500,2800
+ORD0181,2025-01-16,Vikram,Laptop,Electronics,West,3,55000,43000
+ORD0182,2025-05-31,Neha,Table,Furniture,South,1,8500,5400
+ORD0183,2025-03-08,Pooja,Table,Furniture,West,3,8500,5400
+ORD0184,2025-07-18,Nisha,Shoes,Fashion,South,4,2500,1400
+ORD0185,2025-07-28,Amit,Desk Lamp,Furniture,North,2,1200,650
+ORD0186,2025-07-17,Rahul,Backpack,Accessories,South,3,1500,800
+ORD0187,2025-09-13,Anjali,Jeans,Fashion,East,3,1800,950
+ORD0188,2025-02-27,Rohan,Backpack,Accessories,South,3,1500,800
+ORD0189,2025-05-28,Mohit,Chair,Furniture,South,1,4500,2800
+ORD0190,2025-12-22,Rohan,Mobile,Electronics,West,2,18000,13500
+ORD0191,2025-04-22,Arjun,Laptop,Electronics,South,4,55000,43000
+ORD0192,2025-05-27,Arjun,Chair,Furniture,West,3,4500,2800
+ORD0193,2025-05-30,Raj,Mobile,Electronics,North,5,18000,13500
+ORD0194,2025-08-08,Rahul,Jeans,Fashion,West,1,1800,950
+ORD0195,2025-06-02,Sneha,Headphones,Electronics,South,1,2500,1500
+ORD0196,2025-02-04,Meera,Headphones,Electronics,South,3,2500,1500
+ORD0197,2025-09-14,Karan,Jeans,Fashion,East,3,1800,950
+ORD0198,2025-08-14,Rahul,Chair,Furniture,North,4,4500,2800
+ORD0199,2025-07-20,Neha,Shirt,Fashion,South,3,1200,650
+ORD0200,2025-07-12,Pooja,Chair,Furniture,West,3,4500,2800
+ORD0201,2025-09-26,Meera,Desk Lamp,Furniture,West,1,1200,650
+ORD0202,2025-11-07,Karan,Backpack,Accessories,East,3,1500,800
+ORD0203,2025-10-19,Vikram,Headphones,Electronics,South,3,2500,1500
+ORD0204,2025-05-21,Sneha,Desk Lamp,Furniture,North,1,1200,650
+ORD0205,2025-01-27,Simran,Laptop,Electronics,West,5,55000,43000
+ORD0206,2025-01-29,Anjali,Laptop,Electronics,East,2,55000,43000
+ORD0207,2025-03-05,Aditya,Shoes,Fashion,South,1,2500,1400
+ORD0208,2025-11-26,Aarav,Table,Furniture,South,5,8500,5400
+ORD0209,2025-11-09,Amit,Table,Furniture,South,4,8500,5400
+ORD0210,2025-03-29,Arjun,Mobile,Electronics,East,1,18000,13500
+ORD0211,2025-05-14,Karan,Jeans,Fashion,West,1,1800,950
+ORD0212,2025-06-14,Nisha,Backpack,Accessories,South,2,1500,800
+ORD0213,2025-09-08,Rohan,Table,Furniture,East,4,8500,5400
+ORD0214,2025-12-04,Arjun,Shirt,Fashion,South,1,1200,650
+ORD0215,2025-03-18,Nisha,Chair,Furniture,East,3,4500,2800
+ORD0216,2025-09-17,Neha,Mobile,Electronics,South,5,18000,13500
+ORD0217,2025-12-28,Riya,Backpack,Accessories,East,2,1500,800
+ORD0218,2025-10-20,Riya,Desk Lamp,Furniture,East,1,1200,650
+ORD0219,2025-06-13,Raj,Jeans,Fashion,South,2,1800,950
+ORD0220,2025-11-01,Nisha,Laptop,Electronics,North,3,55000,43000
+ORD0221,2025-06-21,Mohit,Shoes,Fashion,North,2,2500,1400
+ORD0222,2025-03-31,Mohit,Mobile,Electronics,West,1,18000,13500
+ORD0223,2025-03-26,Neha,Chair,Furniture,South,1,4500,2800
+ORD0224,2025-12-30,Meera,Shoes,Fashion,East,3,2500,1400
+ORD0225,2025-01-31,Anjali,Laptop,Electronics,North,5,55000,43000
+ORD0226,2025-11-08,Arjun,Desk Lamp,Furniture,East,4,1200,650
+ORD0227,2025-09-02,Nisha,Shoes,Fashion,West,4,2500,1400
+ORD0228,2025-09-22,Pooja,Laptop,Electronics,East,3,55000,43000
+ORD0229,2025-05-04,Mohit,Desk Lamp,Furniture,West,2,1200,650
+ORD0230,2025-07-13,Nisha,Shoes,Fashion,East,5,2500,1400
+ORD0231,2025-07-04,Amit,Shirt,Fashion,West,2,1200,650
+ORD0232,2025-02-13,Simran,Jeans,Fashion,South,2,1800,950
+ORD0233,2025-07-02,Raj,Jeans,Fashion,East,3,1800,950
+ORD0234,2025-01-09,Pooja,Mobile,Electronics,West,5,18000,13500
+ORD0235,2025-08-19,Pooja,Chair,Furniture,North,1,4500,2800
+ORD0236,2025-04-26,Neha,Shirt,Fashion,South,1,1200,650
+ORD0237,2025-12-05,Kavya,Chair,Furniture,South,3,4500,2800
+ORD0238,2025-02-21,Meera,Shirt,Fashion,East,1,1200,650
+ORD0239,2025-04-12,Neha,Shoes,Fashion,East,3,2500,1400
+ORD0240,2025-09-18,Riya,Chair,Furniture,West,4,4500,2800
+ORD0241,2025-06-24,Riya,Desk Lamp,Furniture,West,4,1200,650
+ORD0242,2025-07-08,Aditya,Backpack,Accessories,South,5,1500,800
+ORD0243,2025-10-13,Sneha,Chair,Furniture,West,1,4500,2800
+ORD0244,2025-07-05,Aditya,Mobile,Electronics,West,3,18000,13500
+ORD0245,2025-07-21,Riya,Chair,Furniture,East,3,4500,2800
+ORD0246,2025-02-09,Riya,Backpack,Accessories,North,2,1500,800
+ORD0247,2025-09-25,Riya,Desk Lamp,Furniture,East,4,1200,650
+ORD0248,2025-01-02,Rohan,Shirt,Fashion,South,1,1200,650
+ORD0249,2025-10-11,Riya,Jeans,Fashion,South,5,1800,950
+ORD0250,2025-11-10,Sneha,Backpack,Accessories,South,5,1500,800
+ORD0251,2025-05-31,Priya,Headphones,Electronics,West,4,2500,1500
+ORD0252,2025-03-23,Meera,Laptop,Electronics,East,5,55000,43000
+ORD0253,2025-12-04,Amit,Headphones,Electronics,West,2,2500,1500
+ORD0254,2025-01-21,Pooja,Laptop,Electronics,West,1,55000,43000
+ORD0255,2025-02-09,Mohit,Shirt,Fashion,East,4,1200,650
+ORD0256,2025-08-28,Nisha,Table,Furniture,North,5,8500,5400
+ORD0257,2025-09-27,Pooja,Table,Furniture,West,2,8500,5400
+ORD0258,2025-11-28,Vikram,Laptop,Electronics,North,4,55000,43000
+ORD0259,2025-11-10,Amit,Headphones,Electronics,North,5,2500,1500
+ORD0260,2025-04-06,Kavya,Jeans,Fashion,East,1,1800,950
+ORD0261,2025-05-27,Kavya,Table,Furniture,West,4,8500,5400
+ORD0262,2025-04-03,Vikram,Chair,Furniture,South,5,4500,2800
+ORD0263,2025-05-08,Nisha,Jeans,Fashion,West,5,1800,950
+ORD0264,2025-09-17,Meera,Headphones,Electronics,South,2,2500,1500
+ORD0265,2025-04-11,Karan,Mobile,Electronics,West,5,18000,13500
+ORD0266,2025-09-05,Priya,Mobile,Electronics,East,2,18000,13500
+ORD0267,2025-09-19,Amit,Shoes,Fashion,West,3,2500,1400
+ORD0268,2025-08-21,Anjali,Backpack,Accessories,West,3,1500,800
+ORD0269,2025-02-19,Rohan,Jeans,Fashion,East,1,1800,950
+ORD0270,2025-11-09,Aditya,Backpack,Accessories,East,3,1500,800
+ORD0271,2025-05-24,Sneha,Laptop,Electronics,West,2,55000,43000
+ORD0272,2025-05-06,Rohan,Shoes,Fashion,North,2,2500,1400
+ORD0273,2025-01-25,Pooja,Laptop,Electronics,North,3,55000,43000
+ORD0274,2025-04-21,Sneha,Laptop,Electronics,West,4,55000,43000
+ORD0275,2025-05-06,Amit,Desk Lamp,Furniture,South,5,1200,650
+ORD0276,2025-12-18,Nisha,Backpack,Accessories,East,3,1500,800
+ORD0277,2025-04-14,Rahul,Backpack,Accessories,West,2,1500,800
+ORD0278,2025-07-24,Rahul,Headphones,Electronics,West,5,2500,1500
+ORD0279,2025-07-13,Riya,Shirt,Fashion,East,2,1200,650
+ORD0280,2025-08-15,Kavya,Jeans,Fashion,North,2,1800,950
+ORD0281,2025-03-30,Anjali,Desk Lamp,Furniture,South,1,1200,650
+ORD0282,2025-05-07,Simran,Mobile,Electronics,North,2,18000,13500
+ORD0283,2025-07-24,Anjali,Laptop,Electronics,West,3,55000,43000
+ORD0284,2025-08-20,Amit,Table,Furniture,West,3,8500,5400
+ORD0285,2025-12-30,Meera,Backpack,Accessories,East,2,1500,800
+ORD0286,2025-09-03,Mohit,Desk Lamp,Furniture,South,4,1200,650
+ORD0287,2025-03-09,Neha,Shoes,Fashion,East,2,2500,1400
+ORD0288,2025-06-05,Kavya,Mobile,Electronics,South,5,18000,13500
+ORD0289,2025-07-07,Mohit,Table,Furniture,South,1,8500,5400
+ORD0290,2025-12-09,Riya,Laptop,Electronics,East,1,55000,43000
+ORD0291,2025-01-15,Priya,Headphones,Electronics,North,3,2500,1500
+ORD0292,2025-12-26,Sneha,Laptop,Electronics,South,3,55000,43000
+ORD0293,2025-04-25,Aarav,Table,Furniture,North,5,8500,5400
+ORD0294,2025-08-20,Pooja,Mobile,Electronics,West,1,18000,13500
+ORD0295,2025-09-12,Amit,Desk Lamp,Furniture,North,5,1200,650
+ORD0296,2025-06-29,Pooja,Shirt,Fashion,North,3,1200,650
+ORD0297,2025-01-01,Anjali,Mobile,Electronics,North,3,18000,13500
+ORD0298,2025-03-01,Aarav,Desk Lamp,Furniture,North,3,1200,650
+ORD0299,2025-06-28,Aarav,Headphones,Electronics,South,3,2500,1500
+ORD0300,2025-07-21,Nisha,Shoes,Fashion,South,5,2500,1400
+ORD0301,2025-04-06,Vikram,Jeans,Fashion,South,3,1800,950
+ORD0302,2025-11-30,Sneha,Headphones,Electronics,West,4,2500,1500
+ORD0303,2025-03-25,Aditya,Shirt,Fashion,South,2,1200,650
+ORD0304,2025-06-26,Aarav,Backpack,Accessories,South,3,1500,800
+ORD0305,2025-09-17,Neha,Desk Lamp,Furniture,North,4,1200,650
+ORD0306,2025-04-27,Rohan,Laptop,Electronics,North,5,55000,43000
+ORD0307,2025-01-04,Mohit,Laptop,Electronics,North,5,55000,43000
+ORD0308,2025-02-26,Rohan,Laptop,Electronics,East,4,55000,43000
+ORD0309,2025-03-30,Priya,Shoes,Fashion,East,2,2500,1400
+ORD0310,2025-09-08,Raj,Jeans,Fashion,South,1,1800,950
+ORD0311,2025-11-08,Karan,Headphones,Electronics,East,3,2500,1500
+ORD0312,2025-11-24,Nisha,Mobile,Electronics,West,5,18000,13500
+ORD0313,2025-04-03,Vikram,Headphones,Electronics,West,3,2500,1500
+ORD0314,2025-12-20,Arjun,Shoes,Fashion,West,5,2500,1400
+ORD0315,2025-05-12,Aditya,Laptop,Electronics,West,1,55000,43000
+ORD0316,2025-07-20,Nisha,Shirt,Fashion,North,4,1200,650
+ORD0317,2025-03-20,Karan,Headphones,Electronics,South,4,2500,1500
+ORD0318,2025-10-28,Priya,Shirt,Fashion,West,1,1200,650
+ORD0319,2025-05-07,Pooja,Table,Furniture,North,4,8500,5400
+ORD0320,2025-08-29,Aditya,Mobile,Electronics,West,4,18000,13500
+ORD0321,2025-09-27,Raj,Shirt,Fashion,South,1,1200,650
+ORD0322,2025-02-23,Meera,Desk Lamp,Furniture,North,1,1200,650
+ORD0323,2025-02-22,Kavya,Table,Furniture,East,1,8500,5400
+ORD0324,2025-10-17,Karan,Mobile,Electronics,North,5,18000,13500
+ORD0325,2025-01-02,Mohit,Headphones,Electronics,North,3,2500,1500
+ORD0326,2025-07-30,Meera,Backpack,Accessories,South,1,1500,800
+ORD0327,2025-11-24,Priya,Jeans,Fashion,West,3,1800,950
+ORD0328,2025-03-02,Arjun,Jeans,Fashion,North,2,1800,950
+ORD0329,2025-01-19,Amit,Table,Furniture,East,1,8500,5400
+ORD0330,2025-05-06,Kavya,Headphones,Electronics,West,5,2500,1500
+ORD0331,2025-01-07,Priya,Mobile,Electronics,East,1,18000,13500
+ORD0332,2025-11-06,Simran,Headphones,Electronics,West,2,2500,1500
+ORD0333,2025-08-11,Neha,Chair,Furniture,East,3,4500,2800
+ORD0334,2025-10-02,Kavya,Shirt,Fashion,East,4,1200,650
+ORD0335,2025-07-26,Anjali,Table,Furniture,West,4,8500,5400
+ORD0336,2025-02-24,Amit,Backpack,Accessories,West,3,1500,800
+ORD0337,2025-01-05,Aarav,Backpack,Accessories,West,2,1500,800
+ORD0338,2025-06-06,Amit,Jeans,Fashion,West,1,1800,950
+ORD0339,2025-11-21,Kavya,Table,Furniture,South,1,8500,5400
+ORD0340,2025-06-21,Rohan,Chair,Furniture,South,5,4500,2800
+ORD0341,2025-03-07,Kavya,Headphones,Electronics,North,5,2500,1500
+ORD0342,2025-12-25,Mohit,Desk Lamp,Furniture,North,2,1200,650
+ORD0343,2025-06-21,Simran,Shirt,Fashion,East,4,1200,650
+ORD0344,2025-08-24,Pooja,Desk Lamp,Furniture,South,3,1200,650
+ORD0345,2025-09-28,Kavya,Laptop,Electronics,East,3,55000,43000
+ORD0346,2025-12-13,Meera,Table,Furniture,South,1,8500,5400
+ORD0347,2025-11-26,Kavya,Table,Furniture,West,5,8500,5400
+ORD0348,2025-07-03,Priya,Table,Furniture,North,2,8500,5400
+ORD0349,2025-09-29,Sneha,Shoes,Fashion,North,2,2500,1400
+ORD0350,2025-12-27,Pooja,Backpack,Accessories,West,4,1500,800
+ORD0351,2025-11-20,Arjun,Backpack,Accessories,South,4,1500,800
+ORD0352,2025-05-08,Arjun,Shirt,Fashion,East,3,1200,650
+ORD0353,2025-05-30,Aarav,Shirt,Fashion,East,3,1200,650
+ORD0354,2025-07-04,Sneha,Backpack,Accessories,North,1,1500,800
+ORD0355,2025-05-18,Pooja,Shirt,Fashion,South,4,1200,650
+ORD0356,2025-05-02,Neha,Mobile,Electronics,South,4,18000,13500
+ORD0357,2025-05-04,Aarav,Laptop,Electronics,West,4,55000,43000
+ORD0358,2025-03-14,Priya,Headphones,Electronics,South,4,2500,1500
+ORD0359,2025-11-18,Rahul,Jeans,Fashion,South,3,1800,950
+ORD0360,2025-12-23,Neha,Headphones,Electronics,South,3,2500,1500
+ORD0361,2025-06-20,Sneha,Laptop,Electronics,South,1,55000,43000
+ORD0362,2025-01-04,Sneha,Laptop,Electronics,North,5,55000,43000
+ORD0363,2025-08-27,Kavya,Headphones,Electronics,South,5,2500,1500
+ORD0364,2025-03-27,Anjali,Mobile,Electronics,North,2,18000,13500
+ORD0365,2025-10-07,Rahul,Shirt,Fashion,West,4,1200,650
+ORD0366,2025-02-08,Riya,Backpack,Accessories,East,5,1500,800
+ORD0367,2025-12-14,Meera,Shirt,Fashion,North,3,1200,650
+ORD0368,2025-12-10,Rahul,Mobile,Electronics,North,3,18000,13500
+ORD0369,2025-02-05,Raj,Shoes,Fashion,West,4,2500,1400
+ORD0370,2025-05-27,Karan,Chair,Furniture,East,1,4500,2800
+ORD0371,2025-04-03,Sneha,Laptop,Electronics,North,1,55000,43000
+ORD0372,2025-05-17,Meera,Desk Lamp,Furniture,East,4,1200,650
+ORD0373,2025-04-19,Raj,Table,Furniture,South,5,8500,5400
+ORD0374,2025-02-10,Nisha,Shoes,Fashion,North,4,2500,1400
+ORD0375,2025-03-17,Arjun,Laptop,Electronics,West,3,55000,43000
+ORD0376,2025-03-27,Simran,Mobile,Electronics,East,1,18000,13500
+ORD0377,2025-04-07,Neha,Shirt,Fashion,West,4,1200,650
+ORD0378,2025-08-26,Amit,Mobile,Electronics,North,3,18000,13500
+ORD0379,2025-03-31,Simran,Mobile,Electronics,East,1,18000,13500
+ORD0380,2025-07-29,Simran,Desk Lamp,Furniture,East,2,1200,650
+ORD0381,2025-07-13,Aditya,Jeans,Fashion,North,2,1800,950
+ORD0382,2025-04-19,Neha,Headphones,Electronics,North,5,2500,1500
+ORD0383,2025-11-21,Aarav,Laptop,Electronics,West,2,55000,43000
+ORD0384,2025-04-14,Sneha,Jeans,Fashion,South,3,1800,950
+ORD0385,2025-07-15,Raj,Shirt,Fashion,South,2,1200,650
+ORD0386,2025-05-12,Rohan,Mobile,Electronics,North,5,18000,13500
+ORD0387,2025-06-25,Raj,Laptop,Electronics,West,1,55000,43000
+ORD0388,2025-05-16,Meera,Mobile,Electronics,West,2,18000,13500
+ORD0389,2025-04-03,Simran,Mobile,Electronics,North,2,18000,13500
+ORD0390,2025-02-27,Mohit,Mobile,Electronics,North,2,18000,13500
+ORD0391,2025-08-10,Priya,Backpack,Accessories,South,5,1500,800
+ORD0392,2025-07-12,Karan,Shoes,Fashion,East,1,2500,1400
+ORD0393,2025-12-27,Rohan,Desk Lamp,Furniture,West,5,1200,650
+ORD0394,2025-05-16,Sneha,Table,Furniture,West,1,8500,5400
+ORD0395,2025-12-03,Kavya,Desk Lamp,Furniture,South,3,1200,650
+ORD0396,2025-12-07,Rahul,Laptop,Electronics,North,4,55000,43000
+ORD0397,2025-08-16,Priya,Chair,Furniture,West,4,4500,2800
+ORD0398,2025-10-29,Vikram,Table,Furniture,North,5,8500,5400
+ORD0399,2025-06-09,Anjali,Jeans,Fashion,East,4,1800,950
+ORD0400,2025-07-21,Riya,Laptop,Electronics,South,2,55000,43000
+ORD0401,2025-01-23,Pooja,Desk Lamp,Furniture,South,4,1200,650
+ORD0402,2025-06-08,Neha,Mobile,Electronics,West,4,18000,13500
+ORD0403,2025-05-24,Neha,Shoes,Fashion,West,4,2500,1400
+ORD0404,2025-06-01,Aditya,Shirt,Fashion,East,3,1200,650
+ORD0405,2025-08-29,Kavya,Shirt,Fashion,East,1,1200,650
+ORD0406,2025-08-13,Riya,Shoes,Fashion,East,2,2500,1400
+ORD0407,2025-03-06,Priya,Jeans,Fashion,East,5,1800,950
+ORD0408,2025-08-02,Aarav,Desk Lamp,Furniture,West,3,1200,650
+ORD0409,2025-11-22,Aditya,Headphones,Electronics,East,2,2500,1500
+ORD0410,2025-06-15,Karan,Backpack,Accessories,West,4,1500,800
+ORD0411,2025-04-21,Pooja,Mobile,Electronics,West,4,18000,13500
+ORD0412,2025-09-26,Aditya,Shirt,Fashion,South,3,1200,650
+ORD0413,2025-07-25,Rohan,Desk Lamp,Furniture,East,3,1200,650
+ORD0414,2025-09-22,Mohit,Jeans,Fashion,South,3,1800,950
+ORD0415,2025-08-25,Amit,Mobile,Electronics,South,4,18000,13500
+ORD0416,2025-06-19,Amit,Shoes,Fashion,South,1,2500,1400
+ORD0417,2025-02-03,Rahul,Desk Lamp,Furniture,East,1,1200,650
+ORD0418,2025-09-25,Kavya,Chair,Furniture,South,1,4500,2800
+ORD0419,2025-04-30,Raj,Desk Lamp,Furniture,North,1,1200,650
+ORD0420,2025-12-10,Simran,Table,Furniture,West,2,8500,5400
+ORD0421,2025-09-01,Neha,Backpack,Accessories,North,5,1500,800
+ORD0422,2025-10-07,Rohan,Headphones,Electronics,South,2,2500,1500
+ORD0423,2025-09-04,Mohit,Headphones,Electronics,West,4,2500,1500
+ORD0424,2025-12-17,Karan,Headphones,Electronics,East,4,2500,1500
+ORD0425,2025-12-14,Meera,Table,Furniture,East,4,8500,5400
+ORD0426,2025-04-23,Arjun,Headphones,Electronics,North,2,2500,1500
+ORD0427,2025-12-23,Karan,Table,Furniture,South,3,8500,5400
+ORD0428,2025-07-18,Aarav,Chair,Furniture,East,3,4500,2800
+ORD0429,2025-11-16,Riya,Table,Furniture,East,2,8500,5400
+ORD0430,2025-03-06,Mohit,Shoes,Fashion,West,5,2500,1400
+ORD0431,2025-04-28,Simran,Shirt,Fashion,East,4,1200,650
+ORD0432,2025-06-11,Arjun,Shoes,Fashion,West,2,2500,1400
+ORD0433,2025-03-31,Amit,Desk Lamp,Furniture,West,5,1200,650
+ORD0434,2025-04-26,Raj,Backpack,Accessories,West,5,1500,800
+ORD0435,2025-09-29,Riya,Laptop,Electronics,West,2,55000,43000
+ORD0436,2025-02-08,Sneha,Table,Furniture,East,3,8500,5400
+ORD0437,2025-03-29,Arjun,Chair,Furniture,East,4,4500,2800
+ORD0438,2025-04-22,Anjali,Headphones,Electronics,South,3,2500,1500
+ORD0439,2025-05-30,Anjali,Shirt,Fashion,North,4,1200,650
+ORD0440,2025-04-17,Simran,Desk Lamp,Furniture,East,1,1200,650
+ORD0441,2025-01-03,Aarav,Shirt,Fashion,South,3,1200,650
+ORD0442,2025-02-19,Raj,Table,Furniture,North,1,8500,5400
+ORD0443,2025-10-10,Arjun,Chair,Furniture,North,1,4500,2800
+ORD0444,2025-06-14,Riya,Shirt,Fashion,South,1,1200,650
+ORD0445,2025-02-26,Aarav,Backpack,Accessories,South,3,1500,800
+ORD0446,2025-11-17,Mohit,Chair,Furniture,South,5,4500,2800
+ORD0447,2025-01-26,Mohit,Chair,Furniture,North,3,4500,2800
+ORD0448,2025-04-02,Anjali,Table,Furniture,South,5,8500,5400
+ORD0449,2025-08-31,Sneha,Headphones,Electronics,North,4,2500,1500
+ORD0450,2025-07-30,Neha,Desk Lamp,Furniture,North,3,1200,650
+ORD0451,2025-07-21,Vikram,Jeans,Fashion,East,2,1800,950
+ORD0452,2025-10-18,Kavya,Chair,Furniture,North,5,4500,2800
+ORD0453,2025-12-31,Aarav,Laptop,Electronics,East,1,55000,43000
+ORD0454,2025-09-07,Aditya,Laptop,Electronics,North,5,55000,43000
+ORD0455,2025-04-27,Anjali,Shirt,Fashion,South,1,1200,650
+ORD0456,2025-03-18,Priya,Shoes,Fashion,South,4,2500,1400
+ORD0457,2025-05-09,Rahul,Table,Furniture,West,4,8500,5400
+ORD0458,2025-11-27,Raj,Desk Lamp,Furniture,West,3,1200,650
+ORD0459,2025-04-28,Vikram,Shirt,Fashion,East,4,1200,650
+ORD0460,2025-03-03,Sneha,Desk Lamp,Furniture,North,5,1200,650
+ORD0461,2025-02-22,Meera,Headphones,Electronics,West,5,2500,1500
+ORD0462,2025-04-29,Neha,Laptop,Electronics,South,3,55000,43000
+ORD0463,2025-01-25,Karan,Headphones,Electronics,North,2,2500,1500
+ORD0464,2025-02-01,Amit,Laptop,Electronics,West,4,55000,43000
+ORD0465,2025-01-13,Rahul,Laptop,Electronics,East,4,55000,43000
+ORD0466,2025-05-05,Neha,Desk Lamp,Furniture,North,1,1200,650
+ORD0467,2025-11-11,Anjali,Laptop,Electronics,West,3,55000,43000
+ORD0468,2025-06-15,Raj,Jeans,Fashion,North,1,1800,950
+ORD0469,2025-05-24,Karan,Shoes,Fashion,East,3,2500,1400
+ORD0470,2025-04-30,Nisha,Headphones,Electronics,North,3,2500,1500
+ORD0471,2025-10-01,Aditya,Jeans,Fashion,South,2,1800,950
+ORD0472,2025-05-31,Vikram,Shirt,Fashion,East,2,1200,650
+ORD0473,2025-10-02,Riya,Chair,Furniture,North,4,4500,2800
+ORD0474,2025-05-04,Neha,Laptop,Electronics,North,1,55000,43000
+ORD0475,2025-10-28,Priya,Laptop,Electronics,South,4,55000,43000
+ORD0476,2025-11-08,Rohan,Backpack,Accessories,West,4,1500,800
+ORD0477,2025-06-13,Mohit,Mobile,Electronics,South,1,18000,13500
+ORD0478,2025-12-14,Riya,Desk Lamp,Furniture,West,5,1200,650
+ORD0479,2025-03-12,Arjun,Shoes,Fashion,North,3,2500,1400
+ORD0480,2025-12-12,Anjali,Chair,Furniture,South,4,4500,2800
+ORD0481,2025-07-26,Aditya,Laptop,Electronics,East,2,55000,43000
+ORD0482,2025-05-16,Aditya,Desk Lamp,Furniture,South,1,1200,650
+ORD0483,2025-01-19,Mohit,Jeans,Fashion,East,2,1800,950
+ORD0484,2025-08-15,Anjali,Shoes,Fashion,South,3,2500,1400
+ORD0485,2025-10-04,Rohan,Headphones,Electronics,West,2,2500,1500
+ORD0486,2025-02-27,Pooja,Jeans,Fashion,West,2,1800,950
+ORD0487,2025-07-10,Neha,Mobile,Electronics,South,3,18000,13500
+ORD0488,2025-08-22,Kavya,Jeans,Fashion,West,1,1800,950
+ORD0489,2025-01-01,Aarav,Shirt,Fashion,North,3,1200,650
+ORD0490,2025-10-10,Arjun,Desk Lamp,Furniture,West,1,1200,650
+ORD0491,2025-11-21,Priya,Desk Lamp,Furniture,South,5,1200,650
+ORD0492,2025-11-03,Mohit,Shoes,Fashion,South,1,2500,1400
+ORD0493,2025-03-20,Sneha,Shirt,Fashion,East,3,1200,650
+ORD0494,2025-04-20,Kavya,Mobile,Electronics,North,2,18000,13500
+ORD0495,2025-02-06,Amit,Desk Lamp,Furniture,North,1,1200,650
+ORD0496,2025-07-10,Neha,Shoes,Fashion,North,1,2500,1400
+ORD0497,2025-11-11,Neha,Chair,Furniture,South,2,4500,2800
+ORD0498,2025-03-31,Priya,Shirt,Fashion,East,2,1200,650
+ORD0499,2025-04-07,Mohit,Shirt,Fashion,East,3,1200,650
+ORD0500,2025-10-20,Simran,Headphones,Electronics,North,5,2500,1500

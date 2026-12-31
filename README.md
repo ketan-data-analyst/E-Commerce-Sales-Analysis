@@ -30,6 +30,9 @@ The project uses an e-commerce sales dataset containing 500 records, along with 
 - Analyze sales performance
 - Identify top-selling products
 - Understand customer purchasing patterns
+- ## Power BI Dashboard
+
+![E-Commerce Sales Dashboard](Dashboard.png)
 - Analyze regional sales performance
 - Discover business growth opportunities
 

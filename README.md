@@ -38,3 +38,25 @@ The project uses an e-commerce sales dataset containing 500 records, along with 
 
 ## Project Outcome
 The project demonstrates an end-to-end data analytics workflow, from raw data cleaning to business analysis and interactive dashboard development.
+## 📊 Python Visualizations
+
+### 1. Monthly Sales Trend
+![Monthly Sales Trend](monthly_sales_trend.png)
+
+### 2. Category-wise Sales
+![Category-wise Sales](category_wise_sales.png)
+
+### 3. Region-wise Sales
+![Region-wise Sales](region_wise_sales.png)
+
+### 4. Category-wise Sales vs Profit
+![Category Sales vs Profit](category_sales_vs_profit.png)
+
+### 5. Category Sales Contribution
+![Category Contribution](category_sales_contribution.png)
+
+### 6. Correlation Heatmap
+![Correlation Heatmap](correlation_heatmap.png)
+
+### 7. Top 10 Customers
+![Top 10 Customers](top_10_customers.png)
